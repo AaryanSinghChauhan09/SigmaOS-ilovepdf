@@ -1,0 +1,5 @@
+[component]
+name = "SigmaOS-ilovepdf"
+version = "0.1.0"
+category = "pdf-tools"
+description = "SigmaOS iLovePDF — PDF manipulation component"
