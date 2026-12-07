@@ -3,3 +3,9 @@ name = "SigmaOS-ilovepdf"
 version = "0.1.0"
 category = "pdf-tools"
 description = "SigmaOS iLovePDF — PDF manipulation component"
+
+[consolidation]
+status = "consolidated"
+into = "SigmaOS-launch"
+date = "2026-12-07"
+note = "Generated scaffold stub; working implementation already exists in SigmaOS-launch. Repo archived (reversible via unarchive)."
