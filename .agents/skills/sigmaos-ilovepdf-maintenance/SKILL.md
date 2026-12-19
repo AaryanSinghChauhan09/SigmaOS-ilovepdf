@@ -1,6 +1,6 @@
 ---
 name: sigmaos-ilovepdf-maintenance
-description: Maintain SigmaOS-ilovepdf (system): SigmaOS iLovePDF — PDF manipulation component
+description: "Maintain SigmaOS-ilovepdf (system): SigmaOS iLovePDF — PDF manipulation component"
 ---
 
 # SigmaOS-ilovepdf Maintenance & Parity Skill
