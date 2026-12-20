@@ -16,4 +16,4 @@ GPL-3.0-or-later
 
 Related SigmaOS **pdf-tools** repositories:
 
-- [SigmaOS-ilovesign](../SigmaOS-ilovesign/README.md) — SigmaOS iLoveSign — Digital signature component
+- [SigmaOS-ilovesign](https://github.com/AaryanSinghChauhan09/SigmaOS-ilovesign) — SigmaOS iLoveSign — Digital signature component
