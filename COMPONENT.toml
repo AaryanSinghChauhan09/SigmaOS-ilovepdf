@@ -1,7 +1,7 @@
 [component]
 name = "SigmaOS-ilovepdf"
 version = "0.1.0"
-category = "pdf-tools"
+category = "Applications"
 description = "iLovePDF manipulation library"
 language = "rust"
 license = "GPL-3.0-or-later"
