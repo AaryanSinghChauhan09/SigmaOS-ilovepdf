@@ -1,7 +1,7 @@
 # SigmaOS-ilovepdf
 
 - **Description:** iLovePDF manipulation library
-- **Language:** Rust · **Maturity:** Consolidated
+- **Language:** rust · **Maturity:** Consolidated
 - **Implementation:** Rust crate — 2 source file(s), ~384 non-empty LOC
 - **Tests:** `tests/` present
 
