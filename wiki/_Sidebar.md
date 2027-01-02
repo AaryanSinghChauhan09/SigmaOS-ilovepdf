@@ -1,6 +1,7 @@
 ## SigmaOS-ilovepdf
 
 - [Home](Home.md)
+- [Development-Plan](Development-Plan.md) — SigmaOS-ilovepdf — Development Plan
 - [ilovepdf_Wiki](ilovepdf_Wiki.md) — SigmaOS-ilovepdf Component Wiki
 - [Regression-matrix](Regression-matrix.md) — SigmaOS-SigmaOS-ilovepdf — Regression Matrix
 - [SIGMAOS-ILOVEPDF_Wiki](SIGMAOS-ILOVEPDF_Wiki.md) — SigmaOS-SigmaOS-ilovepdf Component Wiki
